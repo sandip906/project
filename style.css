@@ -1,0 +1,11 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f7f7f7;color:#222}
+.container{max-width:800px;margin:32px auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+h1{margin-top:0}
+label{display:block;margin:10px 0}
+input[type=text],input[type=email],input[type=date],select,textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:4px}
+button{padding:8px 14px;border:0;background:#0b7cff;color:#fff;border-radius:4px;cursor:pointer}
+.link{margin-left:12px;color:#0b7cff}
+table{width:100%;border-collapse:collapse;margin-top:16px}
+th,td{border:1px solid #e6e6e6;padding:8px;text-align:left}
+.error{background:#ffe6e6;color:#900;padding:8px;border-radius:4px}
+.detail th{width:160px;background:#f5f5f5}
